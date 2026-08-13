@@ -1,0 +1,487 @@
+{
+  "settings": {
+    "websiteTitle": "Shri Khatu Shyam Furniture House | Premium Furniture in Agra",
+    "websiteDescription": "Explore premium sofas, beds, dining furniture, wardrobes and custom handcrafted furniture at Shri Khatu Shyam Furniture House in Shamsabad, Agra.",
+    "logoUrl": "/uploads/shri_khatu_shyam_furniture_house.png",
+    "faviconUrl": "/uploads/shri_khatu_shyam_furniture_house.png",
+    "seoTitle": "Shri Khatu Shyam Furniture House | Best Sofa & Furniture Showroom Agra",
+    "seoDescription": "Discover luxury sofas, solid wood beds, dining tables, wardrobes and custom home interior solutions in Shamsabad, Agra. 5.0 Star Rated Store.",
+    "ogImageUrl": "/src/assets/images/hero_showroom_1786248460816.jpg",
+    "copyrightText": "© 2026 Shri Khatu Shyam Furniture House. All Rights Reserved.",
+    "isSiteActive": true
+  },
+  "businessInfo": {
+    "businessName": "Shri Khatu Shyam Furniture House",
+    "tagline": "Comfort • Quality • Trust",
+    "category": "Sofa Store / Furniture Showroom",
+    "phone": "09012407322",
+    "whatsAppNumber": "+919012407322",
+    "email": "contact@shrikhatushyamfurniture.com",
+    "address": "Maruti City Road, Road, near Petrol Pump, Shamsabad, Agra, Uttar Pradesh 282001",
+    "city": "Agra",
+    "state": "Uttar Pradesh",
+    "pinCode": "282001",
+    "googleMapsUrl": "https://maps.google.com/?q=Maruti+City+Road+Road+near+Petrol+Pump+Shamsabad+Agra+Uttar+Pradesh+282001",
+    "latitude": 27.1167,
+    "longitude": 78.1167,
+    "openingTime": "09:00 AM",
+    "closingTime": "09:00 PM",
+    "openingDays": "Monday - Sunday (All 7 Days)",
+    "rating": 5,
+    "reviewCount": 34,
+    "aboutDescription": "Shri Khatu Shyam Furniture House is a premier furniture store located in Shamsabad, Agra. We specialize in handcrafted plush sofas, solid teakwood beds, dining tables, modular wardrobes, and custom interior solutions designed specifically for modern Indian homes."
+  },
+  "homepage": {
+    "heroHeading": "Shri Khatu Shyam Furniture House",
+    "heroSubheading": "Premium sofas, beds, dining furniture, wardrobes and custom furniture crafted for modern Indian homes.",
+    "heroImageUrl": "/src/assets/images/hero_showroom_1786248460816.jpg",
+    "heroPrimaryBtnText": "View Gallery",
+    "heroPrimaryBtnUrl": "#gallery",
+    "heroSecondaryBtnText": "Visit Showroom",
+    "heroSecondaryBtnUrl": "#contact",
+    "heroCloudImage1": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&q=80&w=1000",
+    "heroCloudImage2": "https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&q=80&w=1000",
+    "heroCloudImage3": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&q=80&w=1000",
+    "aboutHeading": "Crafted for Comfort. Designed for Life.",
+    "aboutDescription": "At Shri Khatu Shyam Furniture House, we believe that your home deserves the finest furniture that combines royal craftsmanship with long-lasting durability. Every piece in our showroom is meticulously manufactured using seasoned hardwoods, high-density foam, and luxury upholstery fabrics.",
+    "aboutImageUrl": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&q=80&w=1200",
+    "aboutHighlights": [
+      "100% Solid Seasoned Hardwood Construction",
+      "Custom Upholstery & Cushioning Options",
+      "Direct Manufacturer Pricing & Fair Value",
+      "5.0 Rated Customer Satisfaction in Agra"
+    ],
+    "ctaHeading": "Transform Your Home Living Experience Today",
+    "ctaDescription": "Visit our Shamsabad showroom or schedule a personalized design consultation over WhatsApp.",
+    "ctaButtonText": "Connect on WhatsApp",
+    "ctaButtonUrl": "https://wa.me/919012407322?text=Hello%20Shri%20Khatu%20Shyam%20Furniture%20House,%20I%20would%20like%20to%20enquire%20about%20your%20furniture."
+  },
+  "navigation": [
+    {
+      "id": "nav-1",
+      "label": "Home",
+      "url": "#home",
+      "isVisible": true,
+      "openInNewTab": false,
+      "displayOrder": 1
+    },
+    {
+      "id": "nav-2",
+      "label": "About",
+      "url": "#about",
+      "isVisible": true,
+      "openInNewTab": false,
+      "displayOrder": 2
+    },
+    {
+      "id": "nav-5",
+      "label": "Gallery",
+      "url": "#gallery",
+      "isVisible": true,
+      "openInNewTab": false,
+      "displayOrder": 3
+    },
+    {
+      "id": "nav-videos",
+      "label": "Videos",
+      "url": "#videos",
+      "isVisible": true,
+      "openInNewTab": false,
+      "displayOrder": 4
+    },
+    {
+      "id": "nav-6",
+      "label": "Why Us",
+      "url": "#why-us",
+      "isVisible": true,
+      "openInNewTab": false,
+      "displayOrder": 5
+    },
+    {
+      "id": "nav-7",
+      "label": "Reviews",
+      "url": "#reviews",
+      "isVisible": true,
+      "openInNewTab": false,
+      "displayOrder": 5
+    },
+    {
+      "id": "nav-8",
+      "label": "Contact",
+      "url": "#contact",
+      "isVisible": true,
+      "openInNewTab": false,
+      "displayOrder": 6
+    }
+  ],
+  "collections": [
+    {
+      "id": "col-sofas",
+      "name": "Sofas & Seating",
+      "slug": "sofas",
+      "description": "Luxurious 3-seater, L-shape sectionals, and velvet lounge sets built for superior relaxation.",
+      "imageUrl": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&q=80&w=800",
+      "isPublished": true,
+      "displayOrder": 1
+    },
+    {
+      "id": "col-beds",
+      "name": "Beds & Bedroom",
+      "slug": "beds",
+      "description": "Solid teakwood king & queen beds with hydraulic storage and upholstered headboards.",
+      "imageUrl": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&q=80&w=800",
+      "isPublished": true,
+      "displayOrder": 2
+    },
+    {
+      "id": "col-dining",
+      "name": "Dining Furniture",
+      "slug": "dining",
+      "description": "Elegant 6-seater and 4-seater dining tables with marble or solid wood finishes.",
+      "imageUrl": "https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&q=80&w=800",
+      "isPublished": true,
+      "displayOrder": 3
+    },
+    {
+      "id": "col-wardrobes",
+      "name": "Wardrobes & Almirahs",
+      "slug": "wardrobes",
+      "description": "Modular 3-door & sliding door wardrobes with mirror accents and secure lock boxes.",
+      "imageUrl": "https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&q=80&w=800",
+      "isPublished": true,
+      "displayOrder": 4
+    },
+    {
+      "id": "col-tv-units",
+      "name": "TV & Console Units",
+      "slug": "tv-units",
+      "description": "Modern entertainment consoles with floating shelves, LED lighting, and cable management.",
+      "imageUrl": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&q=80&w=800",
+      "isPublished": true,
+      "displayOrder": 5
+    },
+    {
+      "id": "col-office",
+      "name": "Office Furniture",
+      "slug": "office",
+      "description": "Ergonomic executive desks, leather office chairs, and study tables.",
+      "imageUrl": "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&q=80&w=800",
+      "isPublished": true,
+      "displayOrder": 6
+    },
+    {
+      "id": "col-recliners",
+      "name": "Recliners & Accent Chairs",
+      "slug": "recliners",
+      "description": "Motorized & manual leatherette recliners with plush lumbar support.",
+      "imageUrl": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&q=80&w=800",
+      "isPublished": true,
+      "displayOrder": 7
+    },
+    {
+      "id": "col-custom",
+      "name": "Custom Furniture",
+      "slug": "custom-furniture",
+      "description": "Bespoke furniture crafted to your exact room dimensions, fabric choice, and design preference.",
+      "imageUrl": "https://images.unsplash.com/photo-1538688525198-9b88f6f53126?auto=format&fit=crop&q=80&w=800",
+      "isPublished": true,
+      "displayOrder": 8
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-1",
+      "name": "Royal Velvet Chesterfield 7-Seater Sofa Set",
+      "category": "Sofas",
+      "description": "Deep-button tufted chesterfield sofa set with solid teak wood frame and high-density 40-density foam for luxurious seating comfort.",
+      "mainImage": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&q=80&w=800",
+      "additionalImages": [
+        "https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&q=80&w=800"
+      ],
+      "specifications": {
+        "Seating Capacity": "3 + 2 + 1 + 1 (7 Persons)",
+        "Frame Material": "Seasoned Teakwood",
+        "Fabric": "Premium Royal Velvet / Suede",
+        "Foam Density": "40-Density Sleepwell Foam",
+        "Warranty": "5 Years Structural Guarantee"
+      },
+      "showPrice": false,
+      "priceOnEnquiry": true,
+      "isFeatured": true,
+      "isPublished": true,
+      "displayOrder": 1
+    },
+    {
+      "id": "prod-2",
+      "name": "Imperial Teakwood King Size Bed with Hydraulic Storage",
+      "category": "Beds",
+      "description": "Handcarved solid teak wood king size bed featuring a grand cushioned velvet headboard and dual smooth gas-lift hydraulic storage chambers.",
+      "mainImage": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&q=80&w=800",
+      "additionalImages": [
+        "https://images.unsplash.com/photo-1540518614846-7ede433c5163?auto=format&fit=crop&q=80&w=800"
+      ],
+      "specifications": {
+        "Bed Size": "King (72 in x 78 in)",
+        "Storage Mechanism": "Heavy Duty Gas-Lift Hydraulics",
+        "Wood Type": "100% Solid Seasoned Teak",
+        "Headboard": "Diamond-Tufted Velvet Padding"
+      },
+      "showPrice": false,
+      "priceOnEnquiry": true,
+      "isFeatured": true,
+      "isPublished": true,
+      "displayOrder": 2
+    },
+    {
+      "id": "prod-3",
+      "name": "Grand Italian Marble Top 6-Seater Dining Set",
+      "category": "Dining Furniture",
+      "description": "Stunning Italian marble top dining table supported by gold-coated stainless steel legs, complemented by 6 ergonomic cushioned dining chairs.",
+      "mainImage": "https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&q=80&w=800",
+      "additionalImages": [],
+      "specifications": {
+        "Table Top": "Italian Composite Marble",
+        "Chair Count": "6 Upholstered Dining Chairs",
+        "Base Frame": "Anti-Rust Brass/Gold PVD Metal Frame"
+      },
+      "showPrice": false,
+      "priceOnEnquiry": true,
+      "isFeatured": true,
+      "isPublished": true,
+      "displayOrder": 3
+    },
+    {
+      "id": "prod-4",
+      "name": "Modern Sliding Mirror Door Modular Wardrobe",
+      "category": "Wardrobes",
+      "description": "Spacious 4-door sliding wardrobe crafted from high-grade marine ply with mirror panels, soft-close drawers, and concealed safety locker.",
+      "mainImage": "https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&q=80&w=800",
+      "additionalImages": [],
+      "specifications": {
+        "Dimensions": "8 ft (H) x 6 ft (W) x 2 ft (D)",
+        "Material": "Waterproof HDMR Board / Marine Ply",
+        "Mechanism": "Soft-Closing Heavy Slider Tracks"
+      },
+      "showPrice": false,
+      "priceOnEnquiry": true,
+      "isFeatured": true,
+      "isPublished": true,
+      "displayOrder": 4
+    },
+    {
+      "id": "prod-5",
+      "name": "Contemporary Wall-Mounted TV Console Unit",
+      "category": "TV Units",
+      "description": "Sleek wall unit featuring warm wooden louvers, warm ambient backlighting strips, and spacious drawers for AV accessories.",
+      "mainImage": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&q=80&w=800",
+      "additionalImages": [],
+      "specifications": {
+        "Suitability": "For TVs up to 75 Inches",
+        "Finish": "Textured Walnut Laminate with Acrylic Accent"
+      },
+      "showPrice": false,
+      "priceOnEnquiry": true,
+      "isFeatured": false,
+      "isPublished": true,
+      "displayOrder": 5
+    },
+    {
+      "id": "prod-6",
+      "name": "Luxury Motorized Leatherette Recliner Chair",
+      "category": "Recliners",
+      "description": "Plush push-button electric recliner with integrated USB charging port, cup holder, and 360-degree swivel rocker base.",
+      "mainImage": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&q=80&w=800",
+      "additionalImages": [],
+      "specifications": {
+        "Control": "Electric Push Button / Motorized",
+        "Material": "Breathable Premium Leatherette",
+        "Extra Features": "USB Charger & Dual Cup Holders"
+      },
+      "showPrice": false,
+      "priceOnEnquiry": true,
+      "isFeatured": true,
+      "isPublished": true,
+      "displayOrder": 6
+    }
+  ],
+  "gallery": [
+    {
+      "id": "gal-1",
+      "title": "Luxury Living Room Setup",
+      "description": "Custom curved sofa set with gold accents installed at a client residence in Agra.",
+      "imageUrl": "/src/assets/images/hero_showroom_1786248460816.jpg",
+      "category": "Living Room",
+      "isPublished": true,
+      "displayOrder": 1
+    },
+    {
+      "id": "gal-2",
+      "title": "Master Bedroom Teak Suite",
+      "description": "Handcrafted king bed with matching nightstands and wardrobe in rich mahogany finish.",
+      "imageUrl": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&q=80&w=800",
+      "category": "Bedroom",
+      "isPublished": true,
+      "displayOrder": 2
+    },
+    {
+      "id": "gal-3",
+      "title": "Royal Marble Dining Area",
+      "description": "Customized 6-seater marble dining arrangement for modern apartment.",
+      "imageUrl": "https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&q=80&w=800",
+      "category": "Dining",
+      "isPublished": true,
+      "displayOrder": 3
+    },
+    {
+      "id": "gal-4",
+      "title": "Shamsabad Showroom Display",
+      "description": "A view of our main sofa showroom on Maruti City Road, Shamsabad.",
+      "imageUrl": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&q=80&w=800",
+      "category": "Showroom",
+      "isPublished": true,
+      "displayOrder": 4
+    },
+    {
+      "id": "gal-6",
+      "title": "Custom L-Shape Sectional Sofa",
+      "description": "Bespoke fabric sofa tailored to customer room measurements.",
+      "imageUrl": "https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&q=80&w=800",
+      "category": "Custom Furniture",
+      "isPublished": true,
+      "displayOrder": 6
+    }
+  ],
+  "videos": [
+    {
+      "id": "vid-1",
+      "title": "Grand Showroom Tour & Royal Sofa Collection",
+      "description": "Take a virtual walkthrough of Shri Khatu Shyam Furniture House in Shamsabad, Agra featuring handcrafted teakwood sofas and plush velvet sets.",
+      "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+      "thumbnailUrl": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&q=80&w=800",
+      "category": "Showroom Tour",
+      "isPublished": true,
+      "isFeatured": true,
+      "displayOrder": 1
+    },
+    {
+      "id": "vid-2",
+      "title": "Solid Teakwood Bed Crafting & Finish Process",
+      "description": "Witness the meticulous woodworking and hydraulic storage assembly by our master craftsmen in Agra.",
+      "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
+      "thumbnailUrl": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&q=80&w=800",
+      "category": "Custom Handcrafting",
+      "isPublished": true,
+      "isFeatured": true,
+      "displayOrder": 2
+    }
+  ],
+  "reviews": [],
+  "whyChooseUs": [
+    {
+      "id": "why-1",
+      "title": "Premium Craftsmanship",
+      "description": "Master woodworkers and upholstery artisans with decades of experience.",
+      "iconName": "Award",
+      "displayOrder": 1
+    },
+    {
+      "id": "why-2",
+      "title": "Quality Seasoned Materials",
+      "description": "100% seasoned teak, Sheesham, high-density foam, and premium stain-resistant fabrics.",
+      "iconName": "ShieldCheck",
+      "displayOrder": 2
+    },
+    {
+      "id": "why-3",
+      "title": "Modern & Heritage Designs",
+      "description": "From contemporary minimal aesthetic to royal classic carved designs.",
+      "iconName": "Sparkles",
+      "displayOrder": 3
+    },
+    {
+      "id": "why-4",
+      "title": "Customization Options",
+      "description": "Tailor exact dimensions, fabric textures, cushion firmness, and colors.",
+      "iconName": "Sliders",
+      "displayOrder": 4
+    },
+    {
+      "id": "why-5",
+      "title": "Direct Fair Pricing",
+      "description": "Factory-direct pricing without middleman markups.",
+      "iconName": "Tag",
+      "displayOrder": 5
+    },
+    {
+      "id": "why-6",
+      "title": "Trusted Local Service",
+      "description": "5.0 star Google rated showroom with hundreds of happy families in Agra.",
+      "iconName": "HeartHandshake",
+      "displayOrder": 6
+    }
+  ],
+  "processSteps": [
+    {
+      "id": "proc-1",
+      "stepNumber": "01",
+      "title": "Visit Showroom",
+      "description": "Explore our live furniture displays at Maruti City Road, Shamsabad.",
+      "displayOrder": 1
+    },
+    {
+      "id": "proc-2",
+      "stepNumber": "02",
+      "title": "Choose Design",
+      "description": "Select from our vast catalog of sofas, beds, dining, and storage units.",
+      "displayOrder": 2
+    },
+    {
+      "id": "proc-3",
+      "stepNumber": "03",
+      "title": "Customize Details",
+      "description": "Pick your favorite fabrics, wood finishes, dimensions, and cushioning.",
+      "displayOrder": 3
+    },
+    {
+      "id": "proc-4",
+      "stepNumber": "04",
+      "title": "Precision Crafting",
+      "description": "Your furniture is handcrafted with meticulous attention to detail.",
+      "displayOrder": 4
+    },
+    {
+      "id": "proc-5",
+      "stepNumber": "05",
+      "title": "Safe Delivery",
+      "description": "Carefully blanket-wrapped and delivered directly to your doorstep.",
+      "displayOrder": 5
+    },
+    {
+      "id": "proc-6",
+      "stepNumber": "06",
+      "title": "Enjoy Your Space",
+      "description": "Experience superior comfort and timeless beauty in your home.",
+      "displayOrder": 6
+    }
+  ],
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "youTube": "https://youtube.com",
+    "whatsApp": "https://wa.me/919012407322",
+    "twitter": "",
+    "other": ""
+  },
+  "contactMessages": [
+    {
+      "id": "msg-101",
+      "name": "Sanjay Kushwaha",
+      "phone": "09897123456",
+      "email": "sanjay.k@example.com",
+      "requirement": "Royal Velvet Chesterfield 7-Seater Sofa Set",
+      "message": "Hi, I am looking for a 7-seater sofa set for my new flat near Shamsabad road. Can you send fabric options and delivery timeline?",
+      "dateSubmitted": "2026-08-01 14:30",
+      "status": "read"
+    }
+  ]
+}

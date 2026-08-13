@@ -1,0 +1,6 @@
+{
+  "name": "Shri Khatu Shyam Furniture House",
+  "description": "Premium Furniture & Sofa Store in Shamsabad, Agra. Crafted for comfort, designed for life.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
